@@ -34,7 +34,7 @@
 //   "..."        → o texto a ser escrito
 //   ;            → fim da instrução
 // ----------------------------------------------------------------------------
-Console.WriteLine("Meu nome é Jaqueline, e o meu projeto é sobre Gerência de Projetos");
+Console.WriteLine("Meu nome é Jaqueline, e o meu projeto é sobre Gerenciador de Séries");
 
 
 // ============================================================================
