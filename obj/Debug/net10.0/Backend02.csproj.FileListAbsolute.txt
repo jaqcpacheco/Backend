@@ -1,0 +1,14 @@
+C:\Users\jaque\Backend\Aula02\Backend02\bin\Debug\net10.0\Backend02.exe
+C:\Users\jaque\Backend\Aula02\Backend02\bin\Debug\net10.0\Backend02.deps.json
+C:\Users\jaque\Backend\Aula02\Backend02\bin\Debug\net10.0\Backend02.runtimeconfig.json
+C:\Users\jaque\Backend\Aula02\Backend02\bin\Debug\net10.0\Backend02.dll
+C:\Users\jaque\Backend\Aula02\Backend02\bin\Debug\net10.0\Backend02.pdb
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.AssemblyInfoInputs.cache
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.AssemblyInfo.cs
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.csproj.CoreCompileInputs.cache
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.dll
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\refint\Backend02.dll
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.pdb
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\Backend02.genruntimeconfig.cache
+C:\Users\jaque\Backend\Aula02\Backend02\obj\Debug\net10.0\ref\Backend02.dll
